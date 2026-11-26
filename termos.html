@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termos de Uso - FinFlow</title>
+    <meta name="description" content="Termos de uso do FinFlow.">
+    <meta name="theme-color" content="#09090b">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/components.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class', theme: { extend: {
+            fontFamily: { sans: ['Geist','-apple-system','BlinkMacSystemFont','Segoe UI','sans-serif'], mono: ['Geist Mono','ui-monospace','monospace'] },
+            colors: { bg:'var(--bg)', surface:'var(--surface)', 'surface-2':'var(--surface-2)', line:'var(--border)', 'line-strong':'var(--border-strong)',
+                ink:'var(--ink)', 'ink-2':'var(--ink-2)', 'ink-muted':'var(--ink-muted)', accent:'var(--accent)' } } } }
+    </script>
+    <script src="https://unpkg.com/lucide@0.469.0"></script>
+    <script>
+        if (localStorage.getItem('color-theme') !== 'light') document.documentElement.classList.add('dark');
+    </script>
+    <style>
+        .lp-legal h1 { font: 400 clamp(32px,5vw,44px)/1.1 var(--font-sans); letter-spacing: -0.03em; margin: 0; }
+        .lp-legal h2 { font: 500 20px/28px var(--font-sans); letter-spacing: -0.02em; margin: 40px 0 8px; }
+        .lp-legal p, .lp-legal li { font: 400 16px/26px var(--font-sans); color: var(--ink-2); }
+        .lp-legal p { margin: 8px 0; }
+        .lp-legal ul { margin: 8px 0; padding-left: 22px; list-style: disc; }
+        .lp-legal li { margin: 4px 0; }
+        .lp-legal a { color: var(--accent); }
+        .lp-legal table { width: 100%; border-collapse: collapse; margin: 12px 0; font: 400 14px/20px var(--font-sans); }
+        .lp-legal th, .lp-legal td { text-align: left; padding: 10px 12px; border-top: 1px solid var(--border); vertical-align: top; color: var(--ink-2); }
+        .lp-legal th { color: var(--ink); font-weight: 500; }
+        .lp-legal .scroll-x { overflow-x: auto; }
+        .lp-todo { background: var(--tag-yellow); color: var(--tag-ink); padding: 0 .3em; border-radius: 4px; }
+    </style>
+</head>
+<body class="ff ff-page font-sans antialiased">
+    <header class="px-4 pt-4">
+        <nav class="ff-topnav max-w-[1200px] mx-auto" aria-label="Principal">
+            <a href="index.html" class="ff-logo"><span class="ff-logo__mark"><i data-lucide="activity"></i></span>finflow</a>
+            <span class="flex-1"></span>
+            <a href="privacidade.html" class="ff-btn ff-btn--ghost hidden sm:inline-flex" >Privacidade</a>
+            <a href="termos.html" class="ff-btn ff-btn--ghost hidden sm:inline-flex" aria-current="page">Termos</a>
+            <button type="button" data-theme-toggle aria-label="Alternar tema" class="ff-btn ff-btn--ghost ff-btn--icon">
+                <i data-lucide="sun" class="hidden dark:block"></i><i data-lucide="moon" class="dark:hidden"></i>
+            </button>
+            <a href="https://finflow.luvcode.tech/login" class="ff-btn ff-btn--primary">Entrar</a>
+        </nav>
+    </header>
+    <main class="max-w-[760px] mx-auto px-4 py-12 lp-legal">
+        <a href="index.html" class="text-sm" style="text-decoration:none">&larr; Voltar</a>
+
+        <p class="lp-eyebrow mt-8" style="font:500 12px/16px var(--font-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted)">Última atualização: 18 de novembro de 2026</p>
+        <h1 class="mt-2">Termos de Uso</h1>
+        <p class="mt-4">Ao criar uma conta ou usar o FinFlow, você concorda com estes termos. Leia também a <a href="privacidade.html">Política de Privacidade</a>, que faz parte deste acordo.</p>
+
+        <h2>1. O serviço</h2>
+        <p>O FinFlow é uma ferramenta online de organização financeira pessoal: lançamentos, categorias, cartões, empréstimos, investimentos, relatórios e lançamento por voz. É oferecido por <span class="lp-todo">[RAZÃO SOCIAL / NOME]</span> (CNPJ/CPF <span class="lp-todo">[CNPJ / CPF]</span>), em um plano gratuito e em um plano pago (Pro).</p>
+
+        <h2>2. O FinFlow não é consultoria financeira</h2>
+        <p>O FinFlow é uma ferramenta de registro e visualização. Relatórios, insights e projeções são baseados nos dados que você informa e <strong>não constituem recomendação de investimento, consultoria financeira, contábil ou tributária</strong>. Decisões financeiras são de sua responsabilidade. O FinFlow não faz movimentações bancárias nem acessa suas contas.</p>
+
+        <h2>3. Conta e acesso</h2>
+        <ul>
+            <li>O acesso é feito pela sua conta Google. Você é responsável por manter sua conta Google segura.</li>
+            <li>Você deve ter 18 anos ou mais, ou autorização de um responsável legal.</li>
+            <li>Cada conta é pessoal. Não revenda nem compartilhe o acesso de forma que prejudique o serviço.</li>
+        </ul>
+
+        <h2>4. Uso do lançamento por voz</h2>
+        <p>A voz usa inteligência artificial, que pode errar: valores, datas ou categorias podem ser interpretados de forma incorreta. Confira os lançamentos feitos por voz. O app avisa o que não foi identificado e permite desfazer ou editar. Há limites de uso (por minuto e, conforme o plano, por mês) para garantir o funcionamento para todos.</p>
+
+        <h2>5. Regras de uso</h2>
+        <p>Você concorda em não:</p>
+        <ul>
+            <li>usar o serviço para atividade ilegal, fraude ou lavagem de dinheiro;</li>
+            <li>tentar acessar dados de outras contas, burlar limites ou testar a segurança sem autorização;</li>
+            <li>sobrecarregar o serviço com uso automatizado ou abusivo;</li>
+            <li>copiar, revender ou fazer engenharia reversa do FinFlow, salvo quando a lei permitir.</li>
+        </ul>
+
+        <h2>6. Planos, preço e pagamento</h2>
+        <ul>
+            <li><strong>Grátis</strong>: sem cobrança, com os recursos descritos na página de planos.</li>
+            <li><strong>Pro</strong>: assinatura mensal, no valor informado na página de planos no momento da contratação, cobrada de forma recorrente até o cancelamento.</li>
+            <li>Recursos marcados como "em breve" ainda não estão disponíveis e podem mudar até o lançamento.</li>
+            <li>Podemos alterar preços e a divisão entre planos. Avisaremos com antecedência razoável, e a mudança de preço só vale a partir da próxima renovação.</li>
+        </ul>
+
+        <h2>7. Cancelamento e direito de arrependimento</h2>
+        <p>Você pode cancelar o Pro quando quiser, sem fidelidade. O acesso pago segue até o fim do período já pago, e depois sua conta volta ao plano grátis, com seus dados preservados. Em contratações feitas online, vale o direito de arrependimento de <strong>7 dias</strong> a partir da contratação (art. 49 do Código de Defesa do Consumidor), com reembolso do valor pago.</p>
+        <p>Para pedir cancelamento ou reembolso: <span class="lp-todo">[E-MAIL DE CONTATO]</span>.</p>
+
+        <h2>8. Seus dados e sua conta</h2>
+        <p>Os dados financeiros que você registra são seus. Você pode excluí-los dentro do app, ou excluir a conta por completo em "Minha conta" no app, ou ainda pedir por e-mail em <span class="lp-todo">[E-MAIL DE CONTATO]</span>. Os detalhes de tratamento estão na <a href="privacidade.html">Política de Privacidade</a>.</p>
+
+        <h2>9. Propriedade intelectual</h2>
+        <p>O FinFlow, sua marca, design e código pertencem ao responsável pelo serviço. Estes termos não transferem nenhum direito sobre eles, apenas dão a você o direito pessoal e limitado de usar o serviço.</p>
+
+        <h2>10. Disponibilidade e limitação de responsabilidade</h2>
+        <p>Trabalhamos para manter o FinFlow estável e fazemos cópias de segurança periódicas, mas o serviço é oferecido "como está", sem garantia de funcionamento ininterrupto. Podem ocorrer manutenções e falhas, inclusive de serviços de terceiros (como o login do Google e a IA de voz). Dentro do que a lei permite, não respondemos por danos indiretos, lucros cessantes ou decisões financeiras tomadas com base nas informações do app. Isso não afasta direitos que o Código de Defesa do Consumidor garante a você.</p>
+
+        <h2>11. Suspensão e encerramento</h2>
+        <p>Podemos suspender ou encerrar contas que violem estes termos, com aviso quando possível. Você pode parar de usar o serviço e pedir a exclusão da conta quando quiser. Se encerrarmos o serviço, avisaremos com antecedência para você exportar ou guardar seus dados.</p>
+
+        <h2>12. Alterações nestes termos</h2>
+        <p>Podemos atualizar estes termos. Se a mudança for relevante, avisaremos no app ou por e-mail. Continuar usando o serviço depois do aviso significa que você concorda com a nova versão.</p>
+
+        <h2>13. Lei aplicável e foro</h2>
+        <p>Estes termos seguem as leis do Brasil. Fica eleito o foro do seu domicílio, conforme o Código de Defesa do Consumidor, para resolver qualquer disputa.</p>
+
+        <h2>14. Contato</h2>
+        <p>Dúvidas sobre estes termos: <span class="lp-todo">[E-MAIL DE CONTATO]</span>.</p>
+
+    </main>
+    <footer class="max-w-[1200px] mx-auto px-4 py-8 flex flex-wrap items-center justify-between gap-4 border-t border-line text-xs ff-muted">
+        <span>&copy; 2026 FinFlow. Todos os direitos reservados.</span>
+        <span class="flex gap-4"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos de uso</a></span>
+    </footer>
+    <script>
+        lucide.createIcons();
+        document.querySelectorAll('[data-theme-toggle]').forEach(b => b.addEventListener('click', () => {
+            const d = document.documentElement.classList.toggle('dark');
+            try { localStorage.setItem('color-theme', d ? 'dark' : 'light'); } catch (e) {}
+        }));
+    </script>
+</body>
+</html>
